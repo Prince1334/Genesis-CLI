@@ -1,0 +1,17 @@
+general:
+  max_revision_loops: 10
+  mongo_uri: ""
+  mongo_db: "multi_agent_cli"
+  chroma_dir: ".chroma"
+
+agents:
+  agent1: { model: "glm-5:cloud" }
+  agent2: { model: "glm-5:cloud" }
+  agent3: { model: "glm-5:cloud" }
+  agent4: { model: "glm-5:cloud" }
+  agent5: { model: "glm-5:cloud" }
+  agent6: { model: "glm-5:cloud" }
+  agent7: { model: "glm-5:cloud" }
+  agent8: { model: "glm-5:cloud" }
+  agent9: { model: "glm-5:cloud" }
+  agent10: { model: "glm-5:cloud" }

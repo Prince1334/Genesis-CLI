@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "multi-agent-cli"
+version = "0.1.0"
+description = "Cross-platform multi-agent CLI powered by Ollama, LangChain, and LangGraph"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Multi-Agent CLI" }
+]
+dependencies = [
+  "langchain>=0.3.0",
+  "langchain-core>=0.3.0",
+  "langchain-ollama>=0.2.0",
+  "langgraph>=0.2.0",
+  "pydantic>=2.8.0",
+  "pymongo>=4.8.0",
+  "chromadb>=0.5.0",
+  "typer>=0.12.0",
+  "rich>=13.7.0",
+  "pyyaml>=6.0.1"
+]
+
+[project.optional-dependencies]
+dev = [
+  "ruff>=0.6.0"
+]
+
+[project.scripts]
+genesis = "multi_agent_cli.cli:app"
+ma-cli = "multi_agent_cli.cli:app"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/multi_agent_cli"]
